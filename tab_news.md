@@ -100,6 +100,7 @@ The following challenges are planned for release with the next version of OWASP 
 [![Docker Pulls](https://img.shields.io/docker/pulls/bkimminich/juice-shop.svg?style=for-the-badge)](https://hub.docker.com/r/bkimminich/juice-shop)
 
 <!-- next:juice-shop -->
+* 2026-11-28T22:31:08Z: juice-shop [`v20.5.0`](https://github.com/juice-shop/juice-shop/releases/tag/v20.5.0)
 * 2026-11-08T00:00:00Z: juice-shop [`v20.4.0`](https://github.com/juice-shop/juice-shop/releases/tag/v20.4.0)
 * 2026-10-11T22:48:38Z: juice-shop [`v20.3.0`](https://github.com/juice-shop/juice-shop/releases/tag/v20.3.0)
 * 2026-08-10T21:58:43Z: juice-shop [`v20.2.0`](https://github.com/juice-shop/juice-shop/releases/tag/v20.2.0)
